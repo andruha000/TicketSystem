@@ -1,0 +1,579 @@
+/* Основной фон левого меню */
+.sidebar {
+    -fx-background-color: #333333;  /* Тёмно-серый фон */
+    -fx-padding: 30px;
+    -fx-spacing: 10px;
+    -fx-padding: 60 5 20 5;
+}
+
+/* Стиль кнопок в меню */
+.menu-button {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+    -fx-pref-width: 120px;  /* Минимальная ширина */
+    -fx-max-width: infinity;  /* Растягивание на всю доступную ширину */
+    -fx-pref-height: 30px;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-alignment: center-left;
+    -fx-padding: 0 0 0 10px;
+}
+
+/* Эффект при наведении */
+.menu-button:hover {
+    -fx-background-color: #555555;  /* Цвет при наведении */
+}
+
+.menu-button.active {
+    -fx-background-color: #666666;  /* Темно-серый для активной кнопки */
+    -fx-text-fill: white;
+}
+
+/* Центральная панель (StackPane) */
+.content-pane {
+    -fx-background-color: #f0f0f0;  /* Светло-серый фон */
+}
+
+/* Основной контейнер */
+.flight-container {
+    -fx-background-color: #2a2a2a;
+    -fx-padding: 15px;
+}
+
+/* Заголовок */
+.header-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-padding: 10 0 10 0;
+}
+
+/* Счетчик */
+.counter-label {
+    -fx-font-size: 50px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.counter-label-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #757575;
+}
+
+.text-panel {
+    -fx-font-size: 14px;
+    -fx-text-fill: white;
+}
+
+/* Панель кнопок */
+.button-bar {
+    -fx-padding: 5px 0;
+}
+
+/* Общие стили кнопок */
+.button {
+    -fx-pref-width: 120px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-background-radius: 4px;
+}
+
+/* Кнопка "Добавить" */
+.add-button {
+    -fx-background-color: #2a8c2a;  /* Зелёный */
+    -fx-text-fill: white;
+}
+
+.add-button:hover {
+    -fx-background-color: #3aa33a;
+}
+
+/* Кнопка "Удалить" */
+.delete-button {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-pref-width: 120px;
+    -fx-pref-height: 10px;
+}
+
+.delete-button:hover {
+    -fx-background-color: #3b3b3b;
+}
+
+.ok-button {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 10px;
+}
+
+.ok-button:hover {
+    -fx-background-color: #3b3b3b;
+}
+
+/* Панель поиска */
+.search-bar {
+    -fx-padding: 5px 0;
+}
+
+/* Поле поиска */
+.search-field {
+    -fx-background-color: #1f1f1f;
+    -fx-pref-width: 300px;
+    -fx-padding: 8px;
+    -fx-font-size: 14px;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-text-fill: white;
+}
+
+
+
+/* Кнопка "Поиск" */
+.search-button {
+    -fx-background-color: #2a56c6;  /* Синий */
+    -fx-text-fill: white;
+}
+
+.icon-only-button {
+    -fx-background-color: #2a2a2a;
+    -fx-background-radius: 4px;
+    -fx-content-display: center;
+    -fx-padding: 5px;
+    -fx-min-width: 24px;
+    -fx-min-height: 24px;
+    -fx-shape: "M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z";
+}
+
+.icon-only-button:hover {
+    -fx-background-color: #2a2a2a;
+}
+
+.on-search-button {
+    -fx-background-color: #2a2a2a;
+    -fx-padding: 4;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-pref-width: 30px;
+    -fx-pref-height: 30px;
+    -fx-padding: 0 0 0 10;
+}
+
+.search-icon {
+    -fx-fill: white;          /* Цвет SVG */
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+}
+
+.menu-icon {
+    -fx-fill: white;          /* Цвет SVG */
+    -fx-scale-x: 0.8;
+    -fx-scale-y: 0.8;
+}
+
+
+.on-search-button .svg-path {
+    -fx-fill: white;
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+}
+
+
+
+.search-button:hover {
+    -fx-background-color: #3a66d6;
+}
+
+/* Кнопка "Отменить поиск" */
+.cancel-button {
+    -fx-background-color: #666666;  /* Серый */
+    -fx-text-fill: white;
+}
+
+.cancel-button:hover {
+    -fx-background-color: #767676;
+}
+
+/* Таблица */
+.flight-table {
+    -fx-background-color: #2a2a2a;
+    -fx-table-cell-border-color: transparent;
+    -fx-border-color: transparent;
+    -fx-control-inner-background: #2a2a2a;
+    -fx-selection-bar: #3a3a3a;
+    -fx-selection-bar-text: white;
+    -fx-font-size: 13px;
+    -fx-padding: 10 0 0 0;
+}
+
+.column-header,
+.column-header-background {
+    -fx-background-color: #2a2a2a;
+    -fx-border-color: transparent;
+}
+
+.column-header .label {
+    -fx-text-fill: #757575;
+    -fx-alignment: CENTER_LEFT;
+    -fx-font-size: 14px;
+    -fx-font-weight: normal;
+}
+
+.table-row-cell {
+    -fx-background-color: #2a2a2a;
+    -fx-border-color: transparent;
+    -fx-text-fill: white;
+
+    /* Анимация — нужна для переходов */
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-transition: all 0.2s ease-in-out; /* это НЕ работает напрямую, но оставим для читаемости */
+}
+
+/* При наведении */
+.table-row-cell:hover {
+    -fx-background-color: #353535;
+}
+
+/* При выделении */
+.table-row-cell:filled:selected {
+    -fx-background-color: #3a3a3a;
+}
+
+.table-cell {
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-alignment: CENTER_LEFT;
+
+}
+
+.table-cell:filled:selected {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: white;
+}
+
+/* Стиль для ComboBox */
+.combo-box {
+    -fx-background-color: #1f1f1f; /* Зеленый фон */
+    -fx-text-fill: white; /* Белый текст */
+    -fx-font-size: 14px;
+}
+
+/* Стиль для выпадающего списка */
+.combo-box-popup .list-view {
+    -fx-background-color: #1f1f1f; /* Светло-серый фон списка */
+    -fx-control-inner-background: #1f1f1f;
+}
+
+/* Стиль для элементов списка */
+.combo-box-popup .list-cell {
+    -fx-text-fill: white; /* Темно-серый текст */
+    -fx-background-color: #1f1f1f;
+    -fx-padding: 5px;
+}
+
+/* Стиль при наведении на элемент списка */
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #3b3b3b; /* Серый фон при наведении */
+    -fx-text-fill: white;
+}
+
+/* Стиль для выбранного элемента списка */
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #4a4a4a; /* Зеленый фон выбранного элемента */
+    -fx-text-fill: white;
+}
+
+/* Стиль для стрелки ComboBox */
+.combo-box .arrow {
+    -fx-background-color: white; /* Белая стрелка */
+}
+
+.combo-box .text {
+    -fx-fill: white;
+}
+
+.dark-theme {
+    -fx-background-color: #2d2d2d;
+}
+
+.dark-label {
+    -fx-text-fill: white;
+}
+
+.dark-field {
+    -fx-background-color: #1f1f1f;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: white;
+}
+
+.dark-date-picker {
+    -fx-background-color: #1f1f1f;
+    -fx-text-fill: white;
+}
+
+.dark-date-picker .arrow-button {
+    -fx-background-color: #1f1f1f;
+}
+
+.dark-date-picker .arrow {
+    -fx-background-color: white;
+}
+
+.dark-date-picker .text-field {
+    -fx-background-color: #1f1f1f;
+    -fx-text-fill: white;
+}
+
+.dark-date-picker .date-picker-popup {
+    -fx-background-color: #1f1f1f;
+}
+
+/* Панель с днями недели (ПН, ВТ, СР...) */
+.dark-date-picker .day-name-cell {
+    -fx-background-color: #1f1f1f;  /* Черный фон */
+    -fx-text-fill: white;         /* Белый текст */
+    -fx-border-color: #1f1f1f;       /* Границы (опционально) */
+    -fx-font-weight: bold;        /* Жирный шрифт */
+}
+
+/* Заголовок календаря (месяц и год) */
+.dark-date-picker .month-year-pane {
+    -fx-background-color: #1f1f1f;
+    -fx-text-fill: white;
+}
+
+/* Текст заголовка */
+.dark-date-picker .month-year-pane .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.dark-date-picker .day-cell {
+    -fx-background-color: #1f1f1f; /* Фон ячеек */
+    -fx-text-fill: white; /* Цвет текста */
+    -fx-border-color: #1f1f1f; /* Чёрные границы (сетка) */
+}
+
+.dark-date-picker .day-cell:hover {
+    -fx-background-color: #3b3b3b; /* При наведении */
+    -fx-border-color: #3b3b3b;
+}
+
+.dark-date-picker .day-cell:selected {
+    -fx-background-color: #4a4a4a; /* Выбранная дата */
+    -fx-border-color: black !important;
+}
+
+.dark-date-picker .day-cell:today {
+    -fx-background-color: #2a2a2a; /* Сегодняшняя дата */
+    -fx-border-color: black !important;
+}
+
+.dark-date-picker .day-cell:selected {
+    -fx-background-color: green;
+}
+
+.dark-spinner {
+    -fx-background-color: #1f1f1f;
+}
+
+.dark-spinner .text-field {
+    -fx-background-color: #1f1f1f;
+    -fx-text-fill: white;
+}
+
+.dark-spinner .increment-arrow-button,
+.dark-spinner .decrement-arrow-button {
+    -fx-background-color: #1f1f1f;
+}
+
+.dark-spinner .increment-arrow,
+.dark-spinner .decrement-arrow {
+    -fx-background-color: white;
+}
+
+.dark-date-picker .month-year-pane .spinner {
+    -fx-background-color: transparent;
+}
+
+.flight-list {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-pref-height: 400px;
+}
+
+.flight-list .list-cell {
+    -fx-padding: 8px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.flight-list .list-cell:filled:hover {
+    -fx-background-color: #f0f0f0;
+    -fx-cursor: hand;
+}
+
+.flight-list .list-cell:filled:selected {
+    -fx-background-color: #d0e0ff;
+}
+
+
+.white-label {
+    -fx-text-fill: white;
+}
+
+.grey-field {
+    -fx-background-color: #1f1f1f;
+    -fx-text-fill: white;
+}
+
+.check-box {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-padding: 5;
+}
+
+.check-box .box {
+    -fx-background-color: #1f1f1f;
+    -fx-border-color: #1f1f1f;
+    -fx-border-width: 2;
+    -fx-border-radius: 2;
+    -fx-background-radius: 2;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.add-button-style{
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-pref-width: 200px;
+    -fx-pref-height: 10px;
+}
+
+.add-button-style:hover {
+    -fx-background-color: #3b3b3b;
+}
+
+.sell-button-style{
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-pref-width: 170px;
+    -fx-pref-height: 10px;
+}
+
+.sell-button-style:hover {
+    -fx-background-color: #3b3b3b;
+}
+
+.reg-button-style{
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-pref-width: 250px;
+    -fx-pref-height: 10px;
+}
+
+.reg-button-style:hover {
+    -fx-background-color: #3b3b3b;
+}
+
+.flight-type-button {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-pref-width: 150px;
+    -fx-pref-height: 10px;
+}
+
+.flight-type-button:hover {
+    -fx-background-color: #3b3b3b;
+}
+
+.flight-type-button:selected {
+    -fx-background-color: white;
+    -fx-text-fill: #2a2a2a;
+    -fx-border-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-pref-width: 150px;
+    -fx-pref-height: 10px;
+}
+
+.icon-update {
+    -fx-background-color: #575757;
+    -fx-background-radius: 4px;
+    -fx-content-display: center;
+    -fx-padding: 0px;
+    -fx-max-width: 18px;
+    -fx-max-height: 15px;
+    -fx-shape: "M200-200h57l391-391-57-57-391 391v57Zm-80 80v-170l528-527q12-11 26.5-17t30.5-6q16 0 31 6t26 18l55 56q12 11 17.5 26t5.5 30q0 16-5.5 30.5T817-647L290-120H120Zm640-584-56-56 56 56Zm-141 85-28-29 57 57-29-28Z";
+}
+
+.icon-update:hover {
+    -fx-background-color: white;
+}
+
+.icon-create {
+    -fx-background-color: #575757;
+    -fx-background-radius: 4px;
+    -fx-content-display: center;
+    -fx-padding: 0px;
+    -fx-max-width: 18px;
+    -fx-max-height: 15px;
+    -fx-shape: "M440-440H200v-80h240v-240h80v240h240v80H520v240h-80v-240Z";
+}
+
+.icon-create:hover {
+    -fx-background-color: white;
+}
+
+.icon-delete {
+    -fx-background-color: #575757;
+    -fx-background-radius: 4px;
+    -fx-content-display: center;
+    -fx-padding: 0px;
+    -fx-max-width: 18px;
+    -fx-max-height: 15px;
+    -fx-shape: "m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z";
+}
+
+.icon-delete:hover {
+    -fx-background-color: white;
+}
+
+

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ru.stepup.aviatickets.controller.PassengersController"
+      stylesheets="@css/styles.css"
+      styleClass="flight-container"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+
+    <Label fx:id="passengersCount" styleClass="counter-label" />
+    <Label text="Зарегистрировано пассажиров" styleClass="counter-label-text" />
+    <HBox spacing="20" alignment="CENTER_RIGHT">
+        <Button onAction="#onAddPassenger" styleClass="icon-create"/>
+        <Button onAction="#onUpdatePassenger" fx:id="updateButton" styleClass="icon-update" disable="true"/>
+        <Button onAction="#onDeletePassenger" fx:id="deleteButton" styleClass="icon-delete" disable="true"/>
+    </HBox>
+    <Label text="Список пассажиров:" styleClass="header-label" />
+
+    <TableView fx:id="passengersTable" styleClass="flight-table">
+        <columns>
+            <TableColumn fx:id="nameColumn" text="ФИО" />
+            <TableColumn fx:id="passportColumn" text="Паспорт" />
+            <TableColumn fx:id="birthDateColumn" text="Дата рождения" />
+            <TableColumn fx:id="genderColumn" text="Пол" />
+            <TableColumn fx:id="phoneColumn" text="Телефон" />
+            <TableColumn fx:id="baggageColumn" text="Вес багажа" />
+            <TableColumn fx:id="dateCreation" text="Дата регистрации" />
+        </columns>
+    </TableView>
+</VBox>

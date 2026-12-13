@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ru.stepup.aviatickets.controller.AddFlightController"
+      stylesheets="@css/styles.css"
+      styleClass="flight-container"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+
+    <Label text="Данные рейса:" styleClass="header-label" />
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Тип рейса:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+        <ComboBox fx:id="flightTypeComboBox" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Самолет:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+        <ComboBox fx:id="planeComboBox" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Номер рейса:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+        <TextField fx:id="flightNumberField" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Label text="Город вылета:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+        <TextField fx:id="departureCityField" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+        <Label text="Город прибытия:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+        <TextField fx:id="arrivalCityField" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+        <Label text="Дата вылета:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+        <DatePicker fx:id="departureDatePicker" styleClass="dark-date-picker" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+        <Label text="Время вылета:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+        <HBox spacing="5" GridPane.columnIndex="1" GridPane.rowIndex="6">
+            <Spinner fx:id="departureHourSpinner"  styleClass="dark-spinner" prefWidth="60" />
+            <Label text=":" />
+            <Spinner fx:id="departureMinuteSpinner" styleClass="dark-spinner" prefWidth="60" />
+        </HBox>
+
+        <Label text="Дата прибытия:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="7" />
+        <DatePicker fx:id="arrivalDatePicker" styleClass="dark-date-picker" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+
+        <Label text="Время прибытия:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="8" />
+        <HBox spacing="5" GridPane.columnIndex="1" GridPane.rowIndex="8">
+            <Spinner fx:id="arrivalHourSpinner" styleClass="dark-spinner" prefWidth="60" />
+            <Label text=":" />
+            <Spinner fx:id="arrivalMinuteSpinner" styleClass="dark-spinner" prefWidth="60" />
+        </HBox>
+
+        <Label text="Свободные места:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="9" />
+        <Spinner fx:id="freeSeatsSpinner" styleClass="dark-spinner" GridPane.columnIndex="1" GridPane.rowIndex="9" />
+
+        <Label text="Стартовая цена:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="10" />
+        <TextField fx:id="startPriceField" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="10" />
+
+        <!-- Поля для внутренних рейсов -->
+        <Label text="Региональный код:"  styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="11" />
+        <TextField fx:id="regionalCodeField" styleClass="grey-field" disable="true" GridPane.columnIndex="1" GridPane.rowIndex="11" />
+
+        <!-- Поля для международных рейсов -->
+        <Label text="Страна прибытия:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="12" />
+        <TextField fx:id="arrivalCountryField" styleClass="grey-field" disable="true" GridPane.columnIndex="1" GridPane.rowIndex="12" />
+
+        <Label text="Требуется виза:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="13" />
+        <CheckBox fx:id="needVisaCheckBox" styleClass="check-box" disable="true" GridPane.columnIndex="1" GridPane.rowIndex="13" />
+
+        <!-- Поля для частных рейсов -->
+        <Label text="Организация:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="14" />
+        <TextField fx:id="organizationField" styleClass="grey-field" disable="true" GridPane.columnIndex="1" GridPane.rowIndex="14" />
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="ОК" onAction="#onSave" styleClass="ok-button" />
+        <Button text="Отмена" onAction="#onCancel" styleClass="delete-button" />
+    </HBox>
+</VBox>

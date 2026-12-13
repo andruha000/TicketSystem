@@ -1,0 +1,50 @@
+.alert {
+    -fx-padding: 15;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+}
+
+.alert.error {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+}
+
+.alert.information {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+}
+
+.alert.confirmation {
+    -fx-background-color: #e3f2fd;
+    -fx-border-color: #90caf9;
+}
+
+.dialog-pane .content.label {
+    -fx-font-size: 14px;
+    -fx-padding: 10 0 0 0;
+}
+
+.dialog-pane .header-panel {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: white;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-border-color: white;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 10px;
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: #3b3b3b;
+}
+

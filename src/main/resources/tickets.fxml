@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ru.stepup.aviatickets.controller.TicketsController"
+      stylesheets="@css/styles.css"
+      styleClass="flight-container"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+
+    <Label fx:id="ticketCount" styleClass="counter-label" />
+    <Label text="Продано билетов" styleClass="counter-label-text" />
+    <HBox spacing="20" alignment="CENTER_RIGHT">
+        <Button onAction="#onAddTicket" styleClass="icon-create"/>
+        <Button onAction="#onDeleteTicket" fx:id="deleteButton" styleClass="icon-delete" disable="true"/>
+    </HBox>
+    <Label text="Список билетов:" styleClass="header-label" />
+
+    <TableView fx:id="ticketsTable" styleClass="flight-table">
+        <columns>
+            <TableColumn fx:id="passengerColumn" text="Пассажир" />
+            <TableColumn fx:id="flightColumn" text="Рейс" />
+            <TableColumn fx:id="typeColumn" text="Класс" />
+            <TableColumn fx:id="seatColumn" text="Место" />
+            <TableColumn fx:id="priceColumn" text="Цена" />
+            <TableColumn fx:id="dateCreation" text="Дата продажи" />
+        </columns>
+    </TableView>
+</VBox>

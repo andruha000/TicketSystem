@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ru.stepup.aviatickets.controller.AddPlaneController"
+      stylesheets="@css/styles.css"
+      styleClass="flight-container"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+
+    <Label text="Данные самолета:" styleClass="header-label" />
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Название:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+        <TextField fx:id="planeNameField" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Год выпуска:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+        <Spinner fx:id="releaseYearSpinner" styleClass="dark-spinner" GridPane.columnIndex="1" GridPane.rowIndex="1"
+                 editable="true" />
+
+        <Label text="Количество мест:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+        <Spinner fx:id="placeCountSpinner" styleClass="dark-spinner" GridPane.columnIndex="1" GridPane.rowIndex="2"
+                 editable="true" />
+
+        <Label text="Макс. время полета (ч):" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+        <TextField fx:id="maxFlightTimeField" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+        <Label text="Тип самолета:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+        <ComboBox fx:id="planeTypeComboBox" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="OK" onAction="#onSave" styleClass="ok-button" />
+        <Button text="Отмена" onAction="#onCancel" styleClass="delete-button" />
+    </HBox>
+</VBox>

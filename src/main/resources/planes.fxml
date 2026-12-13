@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ru.stepup.aviatickets.controller.PlanesController"
+      stylesheets="@css/styles.css"
+      styleClass="flight-container"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+
+    <Label fx:id="planesCount" styleClass="counter-label" />
+    <Label text="Число самолетов" styleClass="counter-label-text" />
+    <HBox spacing="20" alignment="CENTER_RIGHT">
+        <Button onAction="#onAddPlane" styleClass="icon-create"/>
+        <Button onAction="#onUpdatePlane" fx:id="updateButton" styleClass="icon-update" disable="true"/>
+        <Button onAction="#onDeletePlane" fx:id="deleteButton" styleClass="icon-delete" disable="true"/>
+    </HBox>
+    <Label text="Список самолетов:" styleClass="header-label" />
+
+    <TableView fx:id="planesTable" styleClass="flight-table">
+        <columns>
+            <TableColumn fx:id="nameColumn" text="Название" />
+            <TableColumn fx:id="yearColumn" text="Год выпуска" />
+            <TableColumn fx:id="seatsColumn" text="Количество мест" />
+            <TableColumn fx:id="flightTimeColumn" text="Макс. время полета" />
+            <TableColumn fx:id="typeColumn" text="Тип самолета" />
+            <TableColumn fx:id="dateCreation" text="Дата добавления" />
+        </columns>
+    </TableView>
+</VBox>

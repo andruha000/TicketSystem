@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      stylesheets="@css/styles.css"
+      fx:controller="ru.stepup.aviatickets.controller.FlightsController"
+      styleClass="flight-container"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+
+    <Label fx:id="flightCount" styleClass="counter-label"/>
+    <Label text="Число рейсов данного типа" styleClass="counter-label-text"/>
+
+    <HBox spacing="20" alignment="CENTER_RIGHT">
+        <Button onAction="#onAddFlight" styleClass="icon-create"/>
+        <Button onAction="#onUpdateFlight" fx:id="updateButton" styleClass="icon-update" disable="true"/>
+        <Button onAction="#onDeleteFlight" fx:id="deleteButton" styleClass="icon-delete" disable="true"/>
+    </HBox>
+    <Label text="Список рейсов:" styleClass="header-label"/>
+    <HBox spacing="10">
+        <ToggleButton text="Внутренние" fx:id="domesticButton"
+                      styleClass="flight-type-button"/>
+        <ToggleButton text="Международные" fx:id="internationalButton"
+                      styleClass="flight-type-button"/>
+        <ToggleButton text="Частные" fx:id="privateButton"
+                      styleClass="flight-type-button"/>
+    </HBox>
+
+    <TableView fx:id="flightsTable" styleClass="flight-table">
+        <columns>
+            <TableColumn fx:id="flightNumberColumn" text="Номер рейса" />
+            <TableColumn fx:id="airplaneColumn" text="Самолет" />
+            <TableColumn fx:id="departureCityColumn" text="Город вылета" />
+            <TableColumn fx:id="arrivalCityColumn" text="Город прибытия" />
+            <TableColumn fx:id="departureTimeColumn" text="Время вылета" />
+            <TableColumn fx:id="arrivalTimeColumn" text="Время прибытия" />
+            <TableColumn fx:id="freeSeatsColumn" text="Свободные места" />
+            <TableColumn fx:id="startPriceColumn" text="Цена" />
+            <TableColumn fx:id="dateCreation" text="Дата добавления" />
+            <TableColumn fx:id="additionalColumn1" text="Доп. поле 1" />
+            <TableColumn fx:id="additionalColumn2" text="Доп. поле 2" visible="false" />
+
+        </columns>
+    </TableView>
+</VBox>

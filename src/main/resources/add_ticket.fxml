@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ru.stepup.aviatickets.controller.AddTicketController"
+      stylesheets="@css/styles.css"
+      styleClass="flight-container"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+
+    <Label text="Данные билета:" styleClass="header-label" />
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Тип билета:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+        <ComboBox fx:id="ticketTypeComboBox" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Пассажир:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+        <ComboBox fx:id="passengerComboBox" styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Рейс:"  styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+        <ComboBox fx:id="flightComboBox"  styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Label text="Номер места:" styleClass="white-label" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+        <TextField fx:id="seatNumberField"  styleClass="grey-field" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="OK" onAction="#onSave" styleClass="ok-button" />
+        <Button text="Отмена" onAction="#onCancel" styleClass="delete-button" />
+    </HBox>
+</VBox>
